@@ -1,0 +1,561 @@
+html{
+      scroll-behavior: smooth;
+}
+html, body{
+    overflow-x: hidden;
+}
+
+body{
+    margin: 0;
+      font-family: 'Metropolis', Arial, sans-serif;
+      overflow-x: hidden;
+      margin: 0;
+}
+*{
+    box-sizing: border-box;
+}
+.top{
+height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    padding: 60px  4px;
+    top:0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+}
+.top.rolagem{
+    padding: 40px 2px;
+    background-color: black;
+}
+
+/*Texto "StasrtbootStrap"*/
+.top img{
+    margin-left: 40px;
+    width:120px;
+
+}
+
+.linkTop{
+    margin-left: 15px;
+    color:white;
+    text-decoration: none;
+    font-size: 15.2px;
+}
+
+.linkTop:focus{
+    color:rgb(255, 200, 0);
+}
+
+.content{
+    background-image: url("imagens/header-bg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color:white;
+    height: 700px;
+}
+.content_button{
+    background-color: rgb(255, 200, 0);
+    padding: 15px;
+    border-radius: 7px;
+    color:white;
+    height: 69px;
+    width: 224.094px;
+    font-size: 18px;
+     font-weight: 700;
+}
+.content button:hover{
+    opacity: 0.9;
+}
+
+.services{
+    display: flex;
+     flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding: 80px 20px;
+}
+.services1{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap:40px;
+     max-width: 1200px;
+     width: 100%;
+     margin: 0 auto;
+}
+
+.servicesText{
+    opacity: 0.5;
+}
+
+.portifolio{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    background-color: #e5f0f0;
+    padding: 80px 20px;
+    
+  
+}
+.portifolio1{
+    display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+     gap:40px;
+     max-width: 1200px;
+     width: 100%;
+     margin: 0 auto;
+    
+}
+.portifolio_Img{
+    background-color: white;
+}  
+.portifolio_Img img{
+    width:100%;
+    display: block;
+   
+}                                     
+.about{
+  display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.team{
+     display: flex;
+     flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding: 80px 20px;
+       background-color: #e5f0f0;
+     width: 100%;
+}
+.team1{
+    display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+     gap:40px;
+     max-width: 1200px;
+     width: 100%;
+     margin: 0 auto;
+}
+.teamIcons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.team_Text{
+    padding: 100px;
+}
+
+.logos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap:40px;
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto; /* <-- muda isto (remove o margin-left) */
+
+    justify-items: center; /* centraliza os itens */
+    align-items: center;
+    padding: 30px;
+}
+
+.contact{
+    background-image: url('imagens/map-image.png');
+    background-color: black;
+    color: white;
+    text-align: center;
+    align-items: center;
+    opacity: 0.8;
+    min-height: 696px;
+    width: 100%;
+}
+.form{
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 colunas */
+    gap: 40px;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 60px;
+}
+
+/* coluna dos inputs */
+.inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* textarea ocupa a outra coluna */
+.textArea{
+    width: 100%;
+}
+
+footer{
+     display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap:40px;
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto; /* <-- muda isto (remove o margin-left) */
+
+    justify-items: center; /* centraliza os itens */
+    align-items: center;
+    padding: 30px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+@media (max-width: 768px){
+            .navBar{
+                display: none;
+            }
+.menu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;              /* menos espaço entre texto e ícone */
+    width: 100px;           /* NOVO tamanho */
+    height: 45px;
+    border-radius: 7px;
+    color: white;
+    border: 1px solid gray;
+    background-color: black;
+    font-size: 12px;
+    padding: 0;
+}
+
+.menu img{
+    width: 14px;
+    height: 14px;
+}   
+footer{
+       grid-template-columns: 1fr;
+    text-align: center;
+}
+.logos{
+    grid-template-columns: 1fr;
+    text-align: center;
+}
+    .form{
+        grid-template-columns: 1fr; /* fica uma coluna só */
+    }
+          }
+
+            
+.nav_Bar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: black;
+    overflow: hidden;
+    max-height: 0;         
+    transition: 0.9s ease;
+     position: fixed;
+    background-color: black;
+    width: 100%;
+    z-index: 9998;
+    margin-top: 78px;
+}
+.nav_Bar.active{
+    max-height: 300px;
+    opacity: 1;
+}
+.nav_Bar ul{
+    margin: 0;
+    padding: 10px 0;
+}
+
+.nav_Bar li{
+    list-style: none;
+    padding: 8px 0;   /* menos espaço entre links */
+    text-align: left;
+}
+
+.nav_Bar a{
+    color: white;
+    font-size: 14px;
+}
+@media (min-width: 768px){
+       
+            .menu{
+                display: none;
+            }
+            
+          
+            .timeline::after{
+
+                 top: 150px;      /* começa perto da 1ª imagem */
+                 bottom: 60px;   /* termina perto da última imagem */
+    
+           }
+
+        }
+
+
+
+
+.portifolio_Img{
+    position:relative;
+    display: inline-block;
+}
+
+.imgBox{
+    position: relative;
+}
+
+.imgBox::after{
+    content: "+";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgb(255, 255, 0, 0.7);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.imgBox:hover::after{
+    opacity: 1;
+    color: white;
+    font-size: 100px;
+}
+
+.relogio{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 9999;
+
+    justify-content: center;
+    align-items: flex-start;
+
+      overflow-y: auto;
+      padding-top: 60px;
+}
+
+.modal_content{
+    position: relative;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+
+    width: 100%;
+    max-width: 1100px;
+
+    height: 120vh;          /* altura fixa maior que a tela */
+    overflow-y: scroll;    /* permite deslizar */
+
+    overflow-x: hidden;
+    text-align: center;
+
+    /* esconder barra */
+    scrollbar-width: none;        /* Firefox */
+    -ms-overflow-style: none;     /* IE/Edge */
+}
+
+.modal_content img{
+    width: 634px;
+    height: auto;
+}
+
+.close{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+
+.close img{
+    width: 30px;
+}
+.texto{
+    margin-left: 200px;
+    margin-right: 200px;
+    line-height: 1.5;
+}
+￼
+
+.relogio a:hover{
+     opacity: 0.5;
+}
+
+#btn:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+.timeline{
+    position: relative;
+    max-width: 1200px;
+    margin: 100px auto;
+}
+
+/* linha central */
+.timeline::after{
+    content: '';
+    position: absolute;
+    width: 2px;
+    background: gray;
+    opacity: 0.4;
+    top: 105px;
+    bottom: 107px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* container base */
+.container{
+    padding: 40px 40px;
+    position: relative;
+    width: 50%;
+}
+
+/* esquerda */
+.left_container{
+    left: 0;
+    text-align: right;
+}
+
+/* direita */
+.right_container{
+    left: 50%;
+}
+.left_container .text_box{
+    margin-right: 60px; /* aproxima da linha/bola */
+    top: -60px; /* sobe o texto */
+    
+}
+
+.right_container .text_box{
+    margin-left: 60px; /* aproxima da linha/bola */
+    top: -60px; /* sobe o texto */
+}
+
+/* caixas */
+.text_box{
+    padding: 20px 30px;
+    background: white;
+    position: relative;
+    font-size: 15px;
+}
+
+/* imagens */
+.container img{
+    position: absolute;
+    width: 150px;
+    border-radius: 50%;
+    border: 3px solid gray;
+    top: 20px;
+    z-index: 10;
+}
+
+/* imagem esquerda */
+.left_container img{
+    right: -75px;
+}
+
+/* imagem direita */
+.right_container img{
+    left: -75px;
+}
+
+/* última bola */
+.last_img{
+    position: absolute;
+    width:150px;
+    height:150px;
+    border-radius: 50%;
+    border: 3px solid gray;
+    background-color: rgb(255, 200, 0);
+    color: white;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    left: -75px;
+    top: 10px;
+}
+.right_container img{
+    left:-80px;
+}
+.last_only p,
+.last_only h2{
+    display: none;
+}
+
+@media  screen and (max-width: 600px) {
+    .timeline{
+        margin: 50px auto;
+    }
+    .timeline::after{
+        left:31px;
+        bottom: 100px;
+        top: 105px;
+    }
+    .container{
+        width:100%;
+        padding-left: 80px;
+        padding-right: 25px;
+    }
+    .text_box{
+        font-size: 13px;
+    }
+    .right_container{
+        left:0;
+
+    }
+
+    .left_container img, .right_container img{
+        left: 10px;
+    }
+
+    .container img{
+        width:40px;
+         left:10px;
+    }
+    .right_container img{
+    left:10px;
+}
+   .last_img{
+        width:40px;
+         left:10px;
+         height: 40px;
+         font-size: 5px;
+   }
+ 
+   .text_box{
+     text-align: left;
+    margin-left: 20px;
+}
+.right_container .text_box{
+    margin-left: 12px; /* aproxima da linha/bola */
+    top: -60px; /* sobe o texto */
+}
+
+}
+
+.team1 a img:hover, footer img:hover{
+    opacity: 0.5;
+}
