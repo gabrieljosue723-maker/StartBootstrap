@@ -7,7 +7,6 @@ html, body{
 
 body{
     margin: 0;
-      font-family: 'Metropolis', Arial, sans-serif;
       overflow-x: hidden;
       margin: 0;
 }
@@ -15,7 +14,7 @@ body{
     box-sizing: border-box;
 }
 .top{
-height: 68px;
+    height: 68px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -34,7 +33,7 @@ height: 68px;
 /*Texto "StasrtbootStrap"*/
 .top img{
     margin-left: 40px;
-    width:120px;
+ 
 
 }
 
@@ -45,8 +44,8 @@ height: 68px;
     font-size: 15.2px;
 }
 
-.linkTop:focus{
-    color:rgb(255, 200, 0);
+.linkTop.active {
+    color: rgb(255, 200, 0);
 }
 
 .content{
@@ -82,6 +81,7 @@ height: 68px;
     text-align: center;
     align-items: center;
     padding: 80px 20px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 .services1{
     display: grid;
@@ -93,7 +93,10 @@ height: 68px;
 }
 
 .servicesText{
-    opacity: 0.5;
+       color: rgb(108, 117, 125);
+       font-family: 'Times New Roman', Times, serif;
+       margin-left: 20px;
+       margin-right: 20px;
 }
 
 .portifolio{
@@ -155,7 +158,8 @@ height: 68px;
 }
 
 .team_Text{
-    padding: 100px;
+   margin-left: 220px;
+    margin-right: 220px;
 }
 
 .logos{
@@ -178,7 +182,7 @@ height: 68px;
     color: white;
     text-align: center;
     align-items: center;
-    opacity: 0.8;
+    opacity: 0.9;
     min-height: 696px;
     width: 100%;
 }
@@ -207,7 +211,7 @@ height: 68px;
 footer{
      display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap:40px;
+  
     width: 100%;
     max-width: 1200px;
 
@@ -222,7 +226,7 @@ a{
     color: black;
 }
 
-@media (max-width: 768px){
+@media (max-width: 767px){
             .navBar{
                 display: none;
             }
@@ -230,15 +234,15 @@ a{
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 2px;              /* menos espaço entre texto e ícone */
-    width: 100px;           /* NOVO tamanho */
-    height: 45px;
+    width: 80px;           /* NOVO tamanho */
+    height: 40px;
     border-radius: 7px;
     color: white;
     border: 1px solid gray;
-    background-color: black;
+    background-color: transparent;
     font-size: 12px;
     padding: 0;
+     margin-right: 6px;
 }
 
 .menu img{
@@ -264,7 +268,7 @@ footer{
     top: 0;
     left: 0;
     width: 100%;
-    background: black;
+    background-color: transparent;
     overflow: hidden;
     max-height: 0;         
     transition: 0.9s ease;
@@ -273,6 +277,8 @@ footer{
     width: 100%;
     z-index: 9998;
     margin-top: 78px;
+    margin-left:5px;
+    opacity: 0.1;
 }
 .nav_Bar.active{
     max-height: 300px;
@@ -293,12 +299,20 @@ footer{
     color: white;
     font-size: 14px;
 }
-@media (min-width: 768px){
+@media (min-width: 992px){
        
-            .menu{
-                display: none;
-            }
-            
+.navBar{
+    display: flex;
+}
+
+.menu{
+    display: none;
+}
+
+.nav_Bar{
+    display: none;
+}
+
           
             .timeline::after{
 
@@ -322,12 +336,12 @@ footer{
 }
 
 .imgBox::after{
-    content: "+";
+    content: '+';
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    background: rgb(255, 255, 0, 0.7);
+    background: rgb(255, 200, 0);
     width: 100%;
     height: 100%;
     display: flex;
@@ -342,39 +356,50 @@ footer{
     color: white;
     font-size: 100px;
 }
-
-.relogio{
-    display: none;
+.relogio {
     position: fixed;
-    inset: 0;
+    inset: 0;  /* ocupa 100% da tela: top/right/bottom/left = 0 */
     background: rgba(0,0,0,0.7);
     z-index: 9999;
 
+    display: flex;
     justify-content: center;
     align-items: flex-start;
+    overflow-y: auto;  /* se o conteúdo for grande, permite scroll */
+    padding-top: 60px;
 
-      overflow-y: auto;
-      padding-top: 60px;
+    opacity: 0;
+    pointer-events: none;   /* desativa cliques quando está fechado */
+    transition: opacity 0.4s ease;  /* anima o aparecer/desaparecer suavemente */
 }
 
-.modal_content{
+.relogio.aberto {
+    opacity: 1;  /* fica visível */
+    pointer-events: all;   /* reativa os cliques */
+}
+
+.modal_content {
     position: relative;
     background: white;
     padding: 20px;
     border-radius: 10px;
-
     width: 100%;
     max-width: 1100px;
-
-    height: 120vh;          /* altura fixa maior que a tela */
-    overflow-y: scroll;    /* permite deslizar */
-
+    height: 120vh;
+    overflow-y: scroll;
     overflow-x: hidden;
     text-align: center;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
 
-    /* esconder barra */
-    scrollbar-width: none;        /* Firefox */
-    -ms-overflow-style: none;     /* IE/Edge */
+    opacity: 0;
+    transform: translateY(-60px);   /* ← começa acima */
+    transition: transform 0.4s ease, opacity 0.4s ease; /* anima as duas propriedades */
+}
+
+.relogio.aberto .modal_content {
+    opacity: 1;
+    transform: translateY(0);       /* ← desce até à posição final */
 }
 
 .modal_content img{
@@ -559,3 +584,112 @@ footer{
 .team1 a img:hover, footer img:hover{
     opacity: 0.5;
 }
+
+/*tablet*/
+
+@media (min-width: 768px) and (max-width: 991px){
+.navBar{
+    display: flex;
+    margin-right: 30px;
+}
+
+.menu{
+    display: none;
+}
+
+.nav_Bar{
+    display: none;
+}
+
+.top img{
+    margin-left: 30px;
+}
+
+.services1{
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+
+/*telefone*/
+
+@media (max-width: 767px){
+    .top{
+        background-color: rgb(36, 34, 34);
+          padding: 40px 2px;
+    }
+    .top.rolagem{
+          background-color: rgb(36, 34, 34);
+    }
+    .services1{
+        display: grid;
+    }
+}
+@media (max-width: 768px) {
+    .services{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+  .services1,
+  .team1 {
+    grid-template-columns: 1fr;
+  }
+  
+}
+@media (min-width: 768px) and (max-width: 991px){
+    
+  .team1{
+      grid-template-columns: 1fr;
+  }
+
+    /* NOVO */
+.portifolio1{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 700px; /* reduz a largura total do grid */
+}
+    .portifolio_Img img{
+        height: 180px;
+        object-fit: cover;
+    }
+}
+
+@media (min-width: 818px) and (max-width:995px){
+    .ser_foto{
+        width: 80px;
+        height: 80px;
+    }
+    .services1{
+         grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+.ser_foto {
+    background-color: rgb(255, 200, 0);
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 16px auto; /* centraliza e dá espaço abaixo */
+}
+
+.ser_foto svg {
+    width: 100px;
+    height: 100px;
+}
+
+@media (min-width: 768px) and (max-width: 995px) {
+    .ser_foto {
+        width: 120px;
+        height: 120px;
+    }
+    .ser_foto svg {
+        width: 60px;
+        height: 60px;
+    }
+    .services1 {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+

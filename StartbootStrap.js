@@ -1,100 +1,139 @@
  document.getElementById("menu").addEventListener("click", function() {
      document.getElementById("nav_Bar").classList.toggle("active");
 });
-document.getElementById('linkTop1').addEventListener('click', function(){
-    document.getElementById('nav_Bar').style.display=('none')
+document.querySelectorAll('.nav_Bar .linkTop').forEach(link => {
+    link.addEventListener('click', () => {
+        document.getElementById('nav_Bar').classList.remove('active');
+    });
 });
-document.getElementById('linkTop2').addEventListener('click', function(){
-    document.getElementById('nav_Bar').style.display=('none')
+document.querySelectorAll('.nav_Bar .linkTop').forEach(link => {
+    link.addEventListener('click', () => {
+        document.getElementById('nav_Bar').classList.remove('active');
+    });
 });
-document.getElementById('linkTop3').addEventListener('click', function(){
-    document.getElementById('nav_Bar').style.display=('none')
+document.querySelectorAll('.nav_Bar .linkTop').forEach(link => {
+    link.addEventListener('click', () => {
+        document.getElementById('nav_Bar').classList.remove('active');
+    });
 });
-document.getElementById('linkTop4').addEventListener('click', function(){
-    document.getElementById('nav_Bar').style.display=('none')
+document.querySelectorAll('.nav_Bar .linkTop').forEach(link => {
+    link.addEventListener('click', () => {
+        document.getElementById('nav_Bar').classList.remove('active');
+    });
 });
-document.getElementById('linkTop5').addEventListener('click', function(){
-    document.getElementById('nav_Bar').style.display=('none')
+document.querySelectorAll('.nav_Bar .linkTop').forEach(link => {
+    link.addEventListener('click', () => {
+        document.getElementById('nav_Bar').classList.remove('active');
+    });
 });
 document.getElementById('menu').addEventListener('click', function(){
     document.getElementById('menu').style.border=('2px solid gray')
 });
-
+// Abrir
 document.getElementById('portifolio_Img1').addEventListener('click', function () {
-        document.getElementById('relogio').style.display = ('flex');
- });
+    document.getElementById('relogio').classList.add('aberto');
+    document.body.style.overflow = 'hidden';
+});
 
- document.getElementById('content_button').addEventListener('click', function () {
-        document.getElementById('relogio').style.display = ('none');
- });
+// Fechar (botão X e botão CLOSE PROJECT)
+document.getElementById('botao_fechar').addEventListener('click', function () {
+    document.getElementById('relogio').classList.remove('aberto');
+    document.body.style.overflow = '';
+});
 
-  document.getElementById('botao_fechar').addEventListener('click', function () {
-        document.getElementById('relogio').style.display = ('none');
- });
+document.getElementById('content_button').addEventListener('click', function () {
+    document.getElementById('relogio').classList.remove('aberto');
+    document.body.style.overflow = '';
+});
 
 
-
+// Abrir
 document.getElementById('portifolio_Img2').addEventListener('click', function () {
-        document.getElementById('relogio2').style.display = ('flex');
- });
-  document.getElementById('content_button2').addEventListener('click', function () {
-        document.getElementById('relogio2').style.display = ('none');
- });
+    document.getElementById('relogio2').classList.add('aberto');
+    document.body.style.overflow = 'hidden';
+});
 
-  document.getElementById('botao_fechar2').addEventListener('click', function () {
-        document.getElementById('relogio2').style.display = ('none');
- });
+// Fechar (botão X e botão CLOSE PROJECT)
+document.getElementById('botao_fechar2').addEventListener('click', function () {
+    document.getElementById('relogio2').classList.remove('aberto');
+    document.body.style.overflow = '';
+});
+
+document.getElementById('content_button2').addEventListener('click', function () {
+    document.getElementById('relogio2').classList.remove('aberto');
+    document.body.style.overflow = '';
+});
+
+// Abrir
+document.getElementById('portifolio_Img3').addEventListener('click', function () {
+    document.getElementById('relogio3').classList.add('aberto');
+    document.body.style.overflow = 'hidden';
+});
+
+// Fechar (botão X e botão CLOSE PROJECT)
+document.getElementById('botao_fechar3').addEventListener('click', function () {
+    document.getElementById('relogio3').classList.remove('aberto');
+    document.body.style.overflow = '';
+});
+
+document.getElementById('content_button3').addEventListener('click', function () {
+    document.getElementById('relogio3').classList.remove('aberto');
+    document.body.style.overflow = '';
+});
+
+// Abrir
+document.getElementById('portifolio_Img4').addEventListener('click', function () {
+    document.getElementById('relogio4').classList.add('aberto');
+    document.body.style.overflow = 'hidden';
+});
+
+// Fechar (botão X e botão CLOSE PROJECT)
+document.getElementById('botao_fechar4').addEventListener('click', function () {
+    document.getElementById('relogio4').classList.remove('aberto');
+    document.body.style.overflow = '';
+});
+
+document.getElementById('content_button4').addEventListener('click', function () {
+    document.getElementById('relogio4').classList.remove('aberto');
+    document.body.style.overflow = '';
+});
 
 
- document.getElementById('portifolio_Img3').addEventListener('click', function () {
-        document.getElementById('relogio3').style.display = ('flex');
- });
-  document.getElementById('content_button3').addEventListener('click', function () {
-        document.getElementById('relogio3').style.display = ('none');
- });
+// Abrir
+document.getElementById('portifolio_Img5').addEventListener('click', function () {
+    document.getElementById('relogio5').classList.add('aberto');
+    document.body.style.overflow = 'hidden';
+});
 
-  document.getElementById('botao_fechar3').addEventListener('click', function () {
-        document.getElementById('relogio3').style.display = ('none');
- });
+// Fechar (botão X e botão CLOSE PROJECT)
+document.getElementById('botao_fechar5').addEventListener('click', function () {
+    document.getElementById('relogio5').classList.remove('aberto');
+    document.body.style.overflow = '';
+});
 
-
-
-  document.getElementById('portifolio_Img4').addEventListener('click', function () {
-        document.getElementById('relogio4').style.display = ('flex');
- });
-  document.getElementById('content_button4').addEventListener('click', function () {
-        document.getElementById('relogio4').style.display = ('none');
- });
-
-  document.getElementById('botao_fechar4').addEventListener('click', function () {
-        document.getElementById('relogio4').style.display = ('none');
- });
-
-
-  document.getElementById('portifolio_Img5').addEventListener('click', function () {
-        document.getElementById('relogio5').style.display = ('flex');
- });
-  document.getElementById('content_button5').addEventListener('click', function () {
-        document.getElementById('relogio5').style.display = ('none');
- });
-
-  document.getElementById('botao_fechar5').addEventListener('click', function () {
-        document.getElementById('relogio5').style.display = ('none');
- });
+document.getElementById('content_button5').addEventListener('click', function () {
+    document.getElementById('relogio5').classList.remove('aberto');
+    document.body.style.overflow = '';
+});
 
 
 
-  document.getElementById('portifolio_Img6').addEventListener('click', function () {
-        document.getElementById('relogio6').style.display = ('flex');
-        document.body.style.overflow = 'hidden';
- });
-  document.getElementById('content_button6').addEventListener('click', function () {
-        document.getElementById('relogio6').style.display = ('none');
- });
+// Abrir
+document.getElementById('portifolio_Img6').addEventListener('click', function () {
+    document.getElementById('relogio6').classList.add('aberto');
+    document.body.style.overflow = 'hidden';
+});
 
-  document.getElementById('botao_fechar6').addEventListener('click', function () {
-        document.getElementById('relogio6').style.display = ('none');
- });
+// Fechar (botão X e botão CLOSE PROJECT)
+document.getElementById('botao_fechar6').addEventListener('click', function () {
+    document.getElementById('relogio6').classList.remove('aberto');
+    document.body.style.overflow = '';
+});
+
+document.getElementById('content_button6').addEventListener('click', function () {
+    document.getElementById('relogio6').classList.remove('aberto');
+    document.body.style.overflow = '';
+});
 
 
 
@@ -135,3 +174,29 @@ form.addEventListener('submit', function(e){
 window.addEventListener("scroll", function(){
     document.querySelector('#header').classList.toggle('rolagem', window.scrollY >0)
 })
+const sections = document.querySelectorAll('#services, #portifolio, #about, #team, #contact');
+const links = document.querySelectorAll('.linkTop');
+
+function activateLink() {
+    let current = "";
+
+    sections.forEach(section => {
+        const top = section.offsetTop;
+        const height = section.offsetHeight;
+
+        if (window.scrollY >= top - 250 && window.scrollY < top + height - 250) {
+            current = section.id;
+        }
+    });
+
+    links.forEach(link => {
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+    });
+}
+
+window.addEventListener("scroll", activateLink);
+window.addEventListener("load", activateLink);

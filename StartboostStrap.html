@@ -10,8 +10,9 @@
 <body>
     <header>
         <div class="top" id="header"> 
-               <img src="imagens/navbar-logo.svg">
-               <div class="navBar" id="navBar">
+               <img style="width:140.422px;
+    height: 24px;" src="imagens/navbar-logo.svg">
+               <div style="margin-right: 40px;; font-family: Arial, Helvetica, sans-serif;" class="navBar" id="navBar">
                   <a class="linkTop" href="#services">SERVICES</a>
                    <a class="linkTop" href="#portifolio">PORTIFOLIO</a>
                    <a class="linkTop" href="#about">ABOUT</a>
@@ -19,11 +20,11 @@
                    <a class="linkTop" href="#contact">CONTACT</a>
                </div>
                 <button class="menu" id="menu">
-    MENU <img src="imagens/menu.png">
+    <p style="margin-right: -35px;">MENU</p><img src="imagens/menu.png">
 </button>
         </div>
     </header>
-        <div class="nav_Bar" id="nav_Bar">
+        <div class="nav_Bar" id="nav_Bar" style="  background-color: rgb(36, 34, 34); font-family: Arial, Helvetica, sans-serif;">
             <ul>
                   <li id="linkTop1"> <a class="linkTop"  href="#services">SERVICES</a></li>
                    <li id="linkTop2"><a class="linkTop"  href="#portifolio">PORTIFOLIO</a></li>
@@ -35,36 +36,44 @@
 
      <!--Content-->
     <div class="content">
-        <i style="font-size: 40px; font-family: 'Times New Roman', Times, serif; font-weight: 400;">Welcome To Our Studio!</i>
-        <h1 style="font-size: 80px;">IT'S NICE TO MEET YOU</h1>
+        <i class="first_cont_text" style="font-size: 40px; font-family: 'Times New Roman', Times, serif; font-weight: 400;">Welcome To Our Studio!</i>
+        <h1 style="font-size: 80px; font-family: Arial, Helvetica, sans-serif;">IT'S NICE TO MEET YOU</h1>
         <button class="content_button">TELL ME MORE</button>
     </div>
 
     <!--SERVICES-->
-    <br><br><br><br><br>
-    <section  class="services" id="services">
-             <h1 style="font-size: 40px;">SERVICES</h1>
-             <i style="opacity: 0.5;">Lorem ipsum dolor sit amet consectetur</i>
-             <br><br><br>
-             <div class="services1">
-                <div >
-                    <img style=" border-radius: 50%; width: 130px;" src="imagens/shopping-cart_5552247.png">
-                  <h2 >E-COMMERCE</h2>
-                  <p  class="servicesText">Lorem ipsum dolor sit amet, consectetur adipisicing elit.   Minima maxime quam architecto quo inventore harum ex magni, dicta impedit.</p>
-                </div>
-                    <div>
-                         <img style="border-radius: 50%;width: 130px;" src="imagens/gallery_8513973.png">
-                  <h2>Resposive Design</h2>
-                  <p  class="servicesText">Lorem ipsum dolor sit amet, consectetur adipisicing elit.   Minima maxime quam architecto quo inventore harum ex magni, dicta impedit.</p>
-                </div>
-                    <div>
-                         <img style="border-radius: 50%;width: 130px;" src="imagens/lock_13570097.png">
-                  <h2>WEb Security</h2>
-                  <p class="servicesText"><i>Lorem ipsum dolor sit amet, consectetur adipisicing elit.   Minima maxime quam architecto quo inventore harum ex magni, dicta impedit.</i></p>
-                </div>
-             </div>
-    </section>
+   <section class="services" id="services">
+    <h1 style="font-size: 40px;">SERVICES</h1>
+    <i style="opacity: 0.5;">Lorem ipsum dolor sit amet consectetur</i>
+    <br><br><br>
+    <div class="services1">
 
+        <div>
+            <div class="ser_foto">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+            </div>
+            <h2>E-COMMERCE</h2>
+            <p class="servicesText">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit.</p>
+        </div>
+
+        <div>
+            <div class="ser_foto">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="12" x="3" y="4" rx="2" ry="2"/><line x1="2" x2="22" y1="20" y2="20"/></svg>
+            </div>
+            <h2>Responsive Design</h2>
+            <p class="servicesText">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit.</p>
+        </div>
+
+        <div>
+            <div class="ser_foto">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h2>Web Security</h2>
+            <p class="servicesText">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore harum ex magni, dicta impedit.</p>
+        </div>
+
+    </div>
+</section>
       <!--PORTIFOLIO-->
     <br><br><br><br><br>
     <section class="portifolio" id="portifolio">
@@ -75,7 +84,7 @@
                 <!--Relogio-->
                  <div class="portifolio_Img">
                       <div class="imgBox" id="portifolio_Img1">
-                              <button  ><img src="imagens/11.jpg"></button>
+                              <img src="imagens/11.jpg">
                      </div>
                      <div style="padding: 25px;">
                          <b style="font-size: 24px; font-weight: 700;">Theads</b><br>
@@ -107,7 +116,7 @@
                  <!--Tenis-->
                  <div class="portifolio_Img">
                       <div class="imgBox" id="portifolio_Img2" >
-                              <button><img src="imagens/22.jpg"></button>
+                              <img src="imagens/22.jpg">
                      </div>
                      <div style="padding: 25px;">
                          <b style="font-size: 24px; font-weight: 700;">Explore</b><br>
@@ -136,7 +145,7 @@
                    <!--Tesla-->
                  <div class="portifolio_Img">
                       <div class="imgBox" id="portifolio_Img3">
-                             <button><img  src="imagens/33.jpg"></button>
+                             <img  src="imagens/33.jpg">
                      </div>
                      <div style="padding: 25px;">
                          <b style="font-size: 24px; font-weight: 700;">Finish</b><br>
@@ -144,7 +153,7 @@
                      </div>
                 </div>
                    <!--TelsaNone-->
-                            <div class="relogio" id="relogio3">
+                            <div style="transition: 0.5;" class="relogio" id="relogio3">
                         <div class="modal_content">
                   <a id="botao_fechar3" class="close">
                    <img src="imagens/close-icon.svg">
@@ -250,7 +259,7 @@
 
 
    <!--ABOUT-->
-     <div class="timeline" id="about">
+     <section class="timeline" id="about">
         <h1 style="text-align: center;">ABOUT</h1>
         <P style="text-align: center; color: gray;">Lorem ipsum dolor sit amet consectetur.</P>
             <div class="container left_container">
@@ -258,7 +267,7 @@
                 <div class="text_box">
                     <h2>2009-2011</h2>
                     <h2>OUr Humble Beginnings</h2>
-                    <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis numquam officiis ducimus, ab ad debitis voluptatum aut cumque obcaecati dolorum? Voluptatum ab soluta delectus consectetur! Veniam nemo eaque nobis aspernatur!</p>
+                    <p style="color: rgb(131, 144, 156)">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis numquam officiis ducimus, ab ad debitis voluptatum aut cumque obcaecati dolorum? Voluptatum ab soluta delectus consectetur! Veniam nemo eaque nobis aspernatur!</p>
                 </div>
             </div>
 
@@ -267,7 +276,7 @@
                 <div class="text_box text_box_right">
                     <h2>March 2011</h2>
                     <h2>An Agency is Born</h2>
-                    <p style="color: gray;"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis numquam officiis ducimus, ab ad debitis voluptatum aut cumque obcaecati dolorum? Voluptatum ab soluta delectus consectetur! Veniam nemo eaque nobis aspernatur!</p>
+                    <p style="color: rgb(131, 144, 156)"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis numquam officiis ducimus, ab ad debitis voluptatum aut cumque obcaecati dolorum? Voluptatum ab soluta delectus consectetur! Veniam nemo eaque nobis aspernatur!</p>
                 </div>
             </div>
 
@@ -276,7 +285,7 @@
                 <div class="text_box">
                     <h2>December 2015</h2>
                     <h2>Transition to Full Service</h2>
-                    <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis numquam officiis ducimus, ab ad debitis voluptatum aut cumque obcaecati dolorum? Voluptatum ab soluta delectus consectetur! Veniam nemo eaque nobis aspernatur!</p>
+                    <p style="color:rgb(131, 144, 156)">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis numquam officiis ducimus, ab ad debitis voluptatum aut cumque obcaecati dolorum? Voluptatum ab soluta delectus consectetur! Veniam nemo eaque nobis aspernatur!</p>
                 </div>
             </div>
 
@@ -285,7 +294,7 @@
                 <div class="text_box text_box_right">
                     <h2>July 2020</h2>
                     <h2>Phase Two Expansion</h2>
-                    <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis numquam officiis ducimus, ab ad debitis voluptatum aut cumque obcaecati dolorum? Voluptatum ab soluta delectus consectetur! Veniam nemo eaque nobis aspernatur!</p>
+                    <p style="color: rgb(131, 144, 156)">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis numquam officiis ducimus, ab ad debitis voluptatum aut cumque obcaecati dolorum? Voluptatum ab soluta delectus consectetur! Veniam nemo eaque nobis aspernatur!</p>
                 </div>
             </div>
 
@@ -297,7 +306,7 @@
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis numquam officiis ducimus, ab ad debitis voluptatum aut cumque obcaecati dolorum? Voluptatum ab soluta delectus consectetur! Veniam nemo eaque nobis aspernatur!</p>
                 </div>
             </div>
-     </div>
+     </section>
 
 
       <!--TEAM-->
@@ -333,7 +342,7 @@
                      </div>
              </div>
             <div class="team_Text">
-                <p style=" opacity: 0.5;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat eius odio, obcaecati amet vel distinctio inventore nesciunt harum? Quas quo dolorem dolorum ad cum magni eum hic, praesentium accusamus incidunt?</p>
+                <p style=" opacity: 0.5;">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut eaque, laboriosam veritatis, quos non quis ad perspiciatis, totam corporis ea, alias ut unde</p>
             </div>
     </section>
 
@@ -357,12 +366,12 @@
           <form >
             <div  class="form">
              <div class="inputs">
-                     <input  id="nome" style=" padding: 15px; height: 66px; border-radius: 7px;"  type="tel" placeholder="Your Phone*"><br>
-                     <input  id="mail" style=" padding: 15px; height: 66px; border-radius: 7px;" type="email" placeholder="Your Email*"><br>
+                     <input  id="nome" style=" padding: 15px; height: 66px; border-radius: 7px;"  type="tel" placeholder="Your Phone*">
+                     <input  id="mail" style=" padding: 15px; height: 66px; border-radius: 7px;" type="email" placeholder="Your Email*">
                       <input  id="phone" style=" padding: 15px; height: 66px; border-radius: 7px;"  type="tel" placeholder="Your Phone*"><br>
             </div>
             <div class="textArea">
-              <textarea id="message" cols="50" rows="18" style=" padding: 15px; width: 100%; border-radius: 7px;" placeholder="Your Message*"></textarea>
+              <textarea id="message" cols="50" rows="13.5" style=" padding: 15px; width: 100%; border-radius: 7px;" placeholder="Your Message*"></textarea>
             </div>
            </div>
            <input id="btn" style="padding: 15px; color: white; background-color: rgb(255, 200, 0);  border-radius: 7px;height: 69px; width: 224.094px; font-size: 18px; font-weight: 700;" type="submit" value="SEND MESSAGE">
@@ -371,12 +380,11 @@
     </section>
 
       <!--Footer-->
-    <br><br>
     <footer>
         <div style="opacity: 0.5;" >Copyright © Your Website 2023</div>
-        <div style="margin-left: 50px;">  <a href="#index"><img style="width: 40px" src="imagens/pomba.png"></a><a href="#index" style="margin-left: 10px;"><img style="width: 40px; margin-left: 10px; margin-right: 10px;"  src="imagens/face.png"></a><a href="#index" style="margin-left: 10px;"><img style="width: 40px"  src="imagens/in .png"></a></div>
+        <div style="margin-left: 50px;">  <a href="#index"><img style="width: 35px" src="imagens/pomba.png"></a><a href="#index" style="margin-left: 10px;"><img style="width: 40px; margin-left: 10px; margin-right: 10px;"  src="imagens/face.png"></a><a href="#index" style="margin-left: 10px;"><img style="width: 35px; margin-right: 50px;"  src="imagens/in .png"></a></div>
         <div style="opacity: 0.5;"><a href="#index">Privacy Policy </a><a href="#index" style="margin-left: 20px;">Terms of Use</a></div>
-    </footer><br><br>
+    </footer>
     <script src="StartbootStrap.js"></script>
 </body>
 </html>
